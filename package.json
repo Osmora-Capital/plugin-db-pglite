@@ -1,0 +1,34 @@
+{
+	"name": "@osmoramails/plugin-db-pglite",
+	"version": "1.0.1",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./driver": "./src/driver.ts"
+	},
+	"osmoramails": {
+		"id": "db-pglite",
+		"name": "PGlite",
+		"description": "In-process PostgreSQL for the self-hosted server.",
+		"kind": "database",
+		"driver": "pglite",
+		"legacy": true,
+		"requires": [],
+		"osmoramails": ">=0.1.0",
+		"capabilities": [],
+		"repository": "Osmora-Capital/plugin-db-pglite"
+	},
+	"dependencies": {
+		"@osmoramails/plugin-sdk": "*"
+	},
+	"peerDependencies": {
+		"@electric-sql/pglite": "^0.5.11"
+	},
+	"peerDependenciesMeta": {
+		"@electric-sql/pglite": {
+			"optional": true
+		}
+	},
+	"license": "SEE LICENSE IN LICENSE"
+}
